@@ -1,8 +1,12 @@
 # CI-sample
-dotnet ci with Resharper and test and report
+Dotnet CI with ReSharper, tests, and reporting.
 
+## Build & Test
 
-
+```bash
+dotnet restore
+dotnet test
+```
 
 # Leap Years Sample app
 
