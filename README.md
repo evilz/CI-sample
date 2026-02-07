@@ -1,12 +1,20 @@
 # CI-sample
 Dotnet CI with ReSharper, tests, and reporting.
 
-## Build & Test
+## Build, Test, & Run
 
 ```bash
+# Restore dependencies
 dotnet restore
+
+# Build the project
+dotnet build
+
+# Run tests
 dotnet test
-```
+
+# Run the application
+dotnet run --project src/LeapYear.csproj
 
 # Leap Years Sample app
 
